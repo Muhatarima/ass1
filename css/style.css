@@ -130,6 +130,7 @@ margin-bottom: 16px;
     margin-bottom: 16px;
 
 }
+
 .card-container .cards .title{
     font-size: 24px;
     font-weight: 600;
@@ -143,6 +144,9 @@ margin-bottom: 16px;
 }
 .card-container .cards{
     box-shadow: 4px 5px 5px rgb(154, 150, 150);
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-bottom: 50px;
 } 
 .middle{
     margin: 120px;
