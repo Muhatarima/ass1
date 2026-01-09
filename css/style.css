@@ -68,15 +68,16 @@ nav ul a{
     
 }
 #top{
-    padding: 8px 12px;
+    padding: 8px 8px;
     color: #469165;
     border-radius: 1000px;
     background-color: #FFFFFF;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
     border: none;
-    max-width: 185px;
+    max-width: 250px; 
     margin:0 auto;
     font-size: 16px;
+    align-items: center;
 
 }
 .hero .context h1 {
