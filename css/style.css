@@ -25,6 +25,10 @@ nav ul a{
     font-size: 16px;
     
 }
+.fix{
+    display: flex;
+    gap: 8px;
+}
 .btn{
     padding:16px 12px;
     border: none;
@@ -180,3 +184,70 @@ color: #000000;
 display: flex;
 gap: 10px;
 }
+.last{
+    text-align: center;
+
+}
+.last-text{
+    
+    padding-top: 120px;
+    padding-bottom: 120px;
+    background-color: rgb(233, 227, 217);
+    width: 84%;
+    margin: 0 auto;
+    margin-bottom: 120px;
+}
+.last .last-text h2{
+    color: #001931;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+.last .last-text p{
+    color: #627382;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 14px;
+}
+footer{
+    background-color: #001931;
+    margin: 0 auto;
+    text-align: center;
+
+}
+footer .copy{
+    display: flex;
+    justify-content: space-around;
+    padding: 120px;
+    margin: 0 auto;
+}
+footer .link img{
+    height: 15px;
+    width: 15px;
+
+}
+
+   footer .link ul {
+  list-style: none;      
+  display: flex;         
+  gap: 20px;             
+  padding: 0;
+  margin: 0;
+}
+
+
+   footer .link li{
+    list-style: none;
+   }
+   footer .link p{
+    font-size: 20px;
+    line-height: 28px;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+   }
+   footer .copy-right{
+    color: #FFFFFF;
+    margin-right: auto;
+    margin-left: auto;
+    padding-bottom: 15px;
+   }
